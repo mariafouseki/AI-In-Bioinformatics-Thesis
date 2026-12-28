@@ -79,6 +79,22 @@ No single algorithm is universally optimal. Model selection depends on data char
 
 Hybrid models, multi-omics integration and explainable AI represent promising directions for future research in Bioinformatics and personalized medicine.
 
+### Detailed Algorithm Comparison
+
+The comparative table evaluates eleven computational methods
+based on data characteristics, computational complexity,
+training time, noise handling, reported performance,
+interpretability and limitations.
+
+[View the Original Comparative Analysis Table (PDF)](algorithm_comparison_table.pdf)
+
+Source: Table 4, pages 101–103 of the original thesis.
+The table is presented in Greek.
+
+Reported performance metrics originate from different
+published studies and are not directly comparable benchmarks.
+
+
 ## Research Scope
 
 This thesis is a literature-based academic study and comparative review. It does not involve original experimental model training or independent computational benchmarking.
